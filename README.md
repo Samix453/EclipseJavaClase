@@ -50,7 +50,7 @@ Cada subcarpeta es un **proyecto independiente de Eclipse** (`src/`, `.project`,
 
 1. Clona el repo:
    ```bash
-   git clone https://github.com/Samix453/<nombre-del-repo>.git
+   git clone https://github.com/Samix453/<EclipseJavaClase>.git
    ```
 2. En Eclipse: **File → Import → General → Existing Projects into Workspace**.
 3. Selecciona la carpeta del proyecto que quieras (por ejemplo `UD3/PokemonArena`) y dale a **Finish**.
