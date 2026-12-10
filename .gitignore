@@ -1,0 +1,19 @@
+# Eclipse workspace metadata (configuración local)
+.metadata/
+**/.metadata/
+.recommenders/
+RemoteSystemsTempFiles/
+
+# Compilados
+bin/
+*.class
+
+# Ficheros temporales
+*.tmp
+*.bak
+*.swp
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

@@ -1,0 +1,3 @@
+1) la diferencia principal sería que la clase, es el "padre" de estos 4 objetos, los cuatro objetos no pueden existir sin cumplir unas normas y funciones que están escritas dentro de su padre (la clase).
+2) que disminuye el stock del pan, en el catĺogo debería verse el cambio, porque la funcion de .venta() lo que hace es simplemente disminuir una cantidad el stock.
+3) 
