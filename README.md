@@ -35,6 +35,7 @@ El repo es un workspace de Eclipse organizado por unidades didácticas:
 | [`UD1/`](UD1) | Primeros pasos: ejercicios básicos, examen y prácticas de la Unidad 1 |
 | [`UD2/`](UD2) | Estructuras de control, arrays, retos (DAW Challenge, Akinator…) y examen |
 | [`UD3/`](UD3) | Programación orientada a objetos: Pokémon Arena, Código Enigma, examen del supermercado… |
+| [`UD4/`](UD4) | Diseño de clases y objetos avanzado | 
 
 Cada subcarpeta es un **proyecto independiente de Eclipse** (`src/`, `.project`, `.classpath`).
 
@@ -71,6 +72,8 @@ Si hay algún problema, escríbeme por Discord (**@sam.453**) y contesto al DM.
 
 - **0.1**
   - Versión inicial: UD1, UD2 y UD3
+- **1.2**
+  - Empezando UD4 10/12/2026
 
 ##  Licencia
 
